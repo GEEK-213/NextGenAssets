@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NexGen Assets</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#0000ef",
+                    "outline-variant": "#c4c7c7",
+                    "surface-tint": "#5f5e5e",
+                    "inverse-on-surface": "#f1f1ed",
+                    "inverse-primary": "#c9c6c5",
+                    "background": "#faf9f5",
+                    "surface": "#faf9f5",
+                    "inverse-surface": "#2f312e",
+                    "error": "#ba1a1a",
+                    "primary-fixed-dim": "#c9c6c5",
+                    "on-primary-fixed": "#1c1b1b",
+                    "on-tertiary-container": "#868381",
+                    "tertiary-fixed-dim": "#cac6c3",
+                    "on-background": "#1a1c1a",
+                    "secondary-fixed": "#e0e0ff",
+                    "tertiary-container": "#1d1b1a",
+                    "on-secondary-fixed": "#00006e",
+                    "primary-container": "#1c1b1b",
+                    "on-tertiary-fixed-variant": "#484645",
+                    "tertiary-fixed": "#e6e1df",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed": "#1d1b1a",
+                    "surface-container-highest": "#e2e3df",
+                    "secondary-fixed-dim": "#bec2ff",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-surface-variant": "#444748",
+                    "tertiary": "#000000",
+                    "on-surface": "#1a1c1a",
+                    "on-primary-container": "#858383",
+                    "on-secondary": "#ffffff",
+                    "outline": "#747878",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#faf9f5",
+                    "surface-container-high": "#e8e8e4",
+                    "on-secondary-container": "#b6baff",
+                    "secondary": "#0001c0",
+                    "surface-container": "#eeeeea",
+                    "primary": "#000000",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#080cff",
+                    "surface-dim": "#dadad6",
+                    "surface-container-low": "#f4f4f0",
+                    "primary-fixed": "#e5e2e1",
+                    "surface-variant": "#e2e3df"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "container-padding": "24px",
+                    "gutter": "1px",
+                    "unit": "4px",
+                    "margin-page": "40px"
+            },
+            "fontFamily": {
+                    "display-2xl": [
+                            "Inter"
+                    ],
+                    "body-lg": [
+                            "Inter"
+                    ],
+                    "label-bold": [
+                            "Inter"
+                    ],
+                    "label-mono": [
+                            "Inter"
+                    ],
+                    "headline-xl-mobile": [
+                            "Inter"
+                    ],
+                    "headline-md": [
+                            "Inter"
+                    ],
+                    "display-lg": [
+                            "Inter"
+                    ],
+                    "body-md": [
+                            "Inter"
+                    ],
+                    "headline-xl": [
+                            "Inter"
+                    ]
+            },
+            "fontSize": {
+                    "display-2xl": [
+                            "120px",
+                            {
+                                    "lineHeight": "110px",
+                                    "letterSpacing": "-0.05em",
+                                    "fontWeight": "900"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "28px",
+                                    "letterSpacing": "0em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-bold": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "label-mono": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-xl-mobile": [
+                            "32px",
+                            {
+                                    "lineHeight": "36px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "28px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "display-lg": [
+                            "72px",
+                            {
+                                    "lineHeight": "72px",
+                                    "letterSpacing": "-0.04em",
+                                    "fontWeight": "800"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "letterSpacing": "0em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-xl": [
+                            "48px",
+                            {
+                                    "lineHeight": "52px",
+                                    "letterSpacing": "-0.03em",
+                                    "fontWeight": "700"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #faf9f5;
+            color: #000000;
+        }
+        .brutal-border {
+            border: 1px solid #000000;
+        }
+        .brutal-border-b {
+            border-bottom: 1px solid #000000;
+        }
+        .brutal-border-t {
+            border-top: 1px solid #000000;
+        }
+        .brutal-border-r {
+            border-right: 1px solid #000000;
+        }
+        .marquee-container {
+            overflow: hidden;
+            white-space: nowrap;
+            width: 100%;
+        }
+        .marquee-content {
+            display: inline-block;
+            animation: marquee 15s linear infinite;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        * {
+            border-radius: 0 !important;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col font-body-md">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface text-primary dark:text-primary docked full-width top-0 border-b border-primary dark:border-primary flat no shadows flex justify-between items-center w-full px-margin-page h-20 brutal-border-b sticky z-50">
+<div class="font-headline-md text-headline-md font-black tracking-tighter text-primary dark:text-primary uppercase">
+            NexGen Assets
+        </div>
+<nav class="hidden md:flex gap-8">
+<a class="text-secondary dark:text-secondary-fixed border-b-2 border-secondary hover:text-secondary dark:hover:text-secondary-fixed transition-none duration-0 uppercase font-label-bold text-label-bold" href="#">Catalog</a>
+<a class="text-primary dark:text-primary font-label-bold text-label-bold hover:text-secondary dark:hover:text-secondary-fixed transition-none duration-0 uppercase" href="#">Designers</a>
+<a class="text-primary dark:text-primary font-label-bold text-label-bold hover:text-secondary dark:hover:text-secondary-fixed transition-none duration-0 uppercase" href="#">Support</a>
+</nav>
+<button class="md:hidden">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="w-full brutal-border-b py-24 md:py-32 px-margin-mobile md:px-margin-page flex flex-col items-start justify-center">
+<h1 class="font-display-2xl text-display-2xl uppercase break-words hyphens-auto w-full text-left leading-[0.85] tracking-tighter max-w-[1400px]">
+                ASSETS FOR THE RUTHLESS BUILDER.
+            </h1>
+<div class="mt-12">
+<button class="bg-primary text-on-primary font-label-bold text-label-bold px-8 py-4 uppercase brutal-border hover:bg-secondary hover:text-on-secondary transition-none cursor-pointer">
+                    BROWSE CATALOG
+                </button>
+</div>
+</section>
+<!-- Marquee -->
+<div class="bg-secondary text-on-secondary py-3 brutal-border-b marquee-container overflow-hidden flex items-center h-16">
+<div class="marquee-content font-label-mono text-label-mono uppercase tracking-widest flex items-center space-x-4">
+<span>FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER •</span>
+<span>FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER • FIGMA • FLUTTER • BLENDER •</span>
+</div>
+</div>
+<!-- Asset Showcase (Masonry Grid) -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 w-full bg-primary gap-px border-b border-primary">
+<!-- Asset 1 -->
+<article class="bg-surface flex flex-col relative group">
+<div class="w-full aspect-[4/3] bg-surface-container-highest relative overflow-hidden border-b border-primary">
+<img alt="Abstract 3D rendering" class="w-full h-full object-cover grayscale opacity-90 group-hover:grayscale-0" data-alt="A striking digital installation art piece featuring glowing, generative geometric shapes suspended in a vast, minimalist gallery space. The room is illuminated by high-key, soft white lighting that creates a bright, modern light-mode aesthetic. The artwork relies on a sophisticated palette of deep blacks and pristine whites, punctuated by intense accents of vibrant electric blue. The mood is serene yet technologically advanced." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5--_3K-_XPW0y2pJDYeDgpVAFX4cYGtCC931NiysikNbacOh9kZHwyAfoyWsoyNSoZbwzkyP-f7if0UhW7_XTBKWAUPZiw0y_Hw8WdmKDgUdaHtWeympeadAzHB0cEN1soePbloi7rygGUB6vmswIJ3Iju06Up0cWPp7dnRvFW8gE5nwXBptaNzfcCfNKDaqk0spfNcs2NePiND0hd7HgD3gU8K-yB5I5oraofqKYu3caonFSowqR-qX7EEQfIzJQLAvPFGe5rRBr"/>
+</div>
+<div class="p-4 flex justify-between items-center">
+<span class="font-label-bold text-label-bold uppercase">Arch_Viz_01.obj</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">$45</span>
+</div>
+</article>
+<!-- Asset 2 -->
+<article class="bg-surface flex flex-col relative group">
+<div class="w-full aspect-[4/3] bg-surface-container-highest relative overflow-hidden border-b border-primary">
+<img alt="Retro computer setup" class="w-full h-full object-cover grayscale opacity-90 group-hover:grayscale-0" data-alt="A striking digital installation art piece featuring glowing, generative geometric shapes suspended in a vast, minimalist gallery space. The room is illuminated by high-key, soft white lighting that creates a bright, modern light-mode aesthetic. The artwork relies on a sophisticated palette of deep blacks and pristine whites, punctuated by intense accents of vibrant electric blue. The mood is serene yet technologically advanced." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASAa6f9RPG3Hlw-quoQFUzE94cUEQNYuikoWjsLix5RXS_oyeEZShj6kdI4KnxctS2dAiiqNvOvivPXsnQtghYRPU6IHzIRhNmeCD7-ZSizwDVnfaFQ4IW8FY_xH7wVOillIxTP0sK5zplxp6hgqrgfds740yx6Ut16oskhQGYWcEUq6Ie4Rax1s8jfmt2L1SZ1YekRnKqAjpSODMmQV4qIjNVTOTx4M2tny_zu80dVDh_QBNGAhLjWuUUlQmpY4V7YPt8idFsHwKd"/>
+</div>
+<div class="p-4 flex justify-between items-center">
+<span class="font-label-bold text-label-bold uppercase">Terminal_UI_Kit.fig</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">$120</span>
+</div>
+</article>
+<!-- Asset 3 -->
+<article class="bg-surface flex flex-col relative group md:col-span-2 lg:col-span-1">
+<div class="w-full aspect-[4/3] md:aspect-auto md:h-full lg:aspect-[4/3] bg-surface-container-highest relative overflow-hidden border-b border-primary">
+<img alt="Abstract wireframe" class="w-full h-full object-cover grayscale opacity-90 group-hover:grayscale-0" data-alt="A striking digital installation art piece featuring glowing, generative geometric shapes suspended in a vast, minimalist gallery space. The room is illuminated by high-key, soft white lighting that creates a bright, modern light-mode aesthetic. The artwork relies on a sophisticated palette of deep blacks and pristine whites, punctuated by intense accents of vibrant electric blue. The mood is serene yet technologically advanced." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrCPC5_iHjsv4AIlnEdivhxVCD2DkkQAXcXfw3eZ8R4I_MeQNL7xLvm7TKnJYoGTgBz02urRmXYKnGgZPyYVV8Im_Hs45A2wLDg-6gXveoIcg291PUvoMGAONlzpJ5B5BSIO5zztVduGEZ2lWngryi7bXKNXI6XQ-S8CWeqN59epbFQX6IO_I_C1AkCtT6VQd2_9ttnF1A8whTuufmDyTxhLQVj7KHaatQig4LU62pRdmI9H3jOXQKVzprsDyooVrhF7Ba1hPPRjNu"/>
+</div>
+<div class="p-4 flex justify-between items-center bg-surface lg:mt-auto">
+<span class="font-label-bold text-label-bold uppercase">Wireframe_Mesh.blend</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">$FREE</span>
+</div>
+</article>
+<!-- Asset 4 -->
+<article class="bg-surface flex flex-col relative group lg:col-span-2">
+<div class="w-full aspect-[16/9] lg:aspect-[2/1] bg-surface-container-highest relative overflow-hidden border-b border-primary">
+<img alt="Minimalist grid pattern" class="w-full h-full object-cover grayscale opacity-90 group-hover:grayscale-0" data-alt="A striking digital installation art piece featuring glowing, generative geometric shapes suspended in a vast, minimalist gallery space. The room is illuminated by high-key, soft white lighting that creates a bright, modern light-mode aesthetic. The artwork relies on a sophisticated palette of deep blacks and pristine whites, punctuated by intense accents of vibrant electric blue. The mood is serene yet technologically advanced." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwvAcoKBrZ-D1TGNyFx_b0nvBFXo2LQmw1rkoqNMRgG4s0LVlulzj5FzOVszfirLBSxnqqBWg2lozxXKKEH4KkQq-iPE5V-vb-rrMc1qoDf0ibjCq50eYpBWuB5kPPEYwuXHx9zDSH-7TN8HXMYiDuz7A9quQ-VmFZ4D5aPeEv0DR9EOBl21LA6WcZdhMQV4s30mnoROayv7puvYewfsCQwOB-nlh99iRNzbTHgk_3SoLo2TtTcmqic98doOhZnFba4iZ83m-oPN8e"/>
+</div>
+<div class="p-4 flex justify-between items-center">
+<span class="font-label-bold text-label-bold uppercase">Grid_System_V2.fig</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">$85</span>
+</div>
+</article>
+<!-- Asset 5 -->
+<article class="bg-surface flex flex-col relative group">
+<div class="w-full aspect-[4/3] lg:aspect-auto lg:h-full bg-surface-container-highest relative overflow-hidden border-b border-primary">
+<div class="w-full h-full bg-gradient-to-br from-primary to-surface-tint flex items-center justify-center grayscale opacity-90 group-hover:grayscale-0">
+<span class="material-symbols-outlined text-[100px] text-surface">layers</span>
+</div>
+</div>
+<div class="p-4 flex justify-between items-center bg-surface lg:mt-auto">
+<span class="font-label-bold text-label-bold uppercase">Icon_Pack_Core.svg</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">$30</span>
+</div>
+</article>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-surface text-primary dark:text-primary full-width bottom border-t border-primary dark:border-primary flat no shadows grid grid-cols-1 md:grid-cols-12 w-full px-margin-page py-16 gap-gutter">
+<div class="md:col-span-6 flex flex-col justify-between h-full min-h-[150px]">
+<div class="font-headline-md text-headline-md font-black text-primary dark:text-primary uppercase tracking-tighter">
+                NexGen Assets
+            </div>
+<div class="font-label-mono text-label-mono mt-8 md:mt-0 uppercase">
+                © 2024 NEXGEN ASSETS. ENGINEERED FOR PERMANENCE.
+            </div>
+</div>
+<div class="md:col-span-6 grid grid-cols-2 md:grid-cols-3 gap-8 md:justify-items-end text-left md:text-right">
+<div class="flex flex-col gap-4">
+<a class="font-label-mono text-label-mono text-primary dark:text-primary hover:text-secondary dark:hover:text-secondary-fixed transition-none duration-0 uppercase" href="#">Catalog</a>
+<a class="font-label-mono text-label-mono text-primary dark:text-primary hover:text-secondary dark:hover:text-secondary-fixed transition-none duration-0 uppercase" href="#">Designers</a>
+</div>
+<div class="flex flex-col gap-4">
+<a class="font-label-mono text-label-mono text-primary dark:text-primary hover:text-secondary dark:hover:text-secondary-fixed transition-none duration-0 uppercase" href="#">Support</a>
+<a class="font-label-mono text-label-mono text-primary dark:text-primary hover:text-secondary dark:hover:text-secondary-fixed transition-none duration-0 uppercase" href="#">Terms</a>
+</div>
+<div class="flex flex-col gap-4">
+<a class="font-label-mono text-label-mono text-primary dark:text-primary hover:text-secondary dark:hover:text-secondary-fixed transition-none duration-0 uppercase" href="#">Privacy</a>
+<a class="font-label-mono text-label-mono text-primary dark:text-primary hover:text-secondary dark:hover:text-secondary-fixed transition-none duration-0 uppercase" href="#">API</a>
+</div>
+</div>
+</footer>
+</body></html>

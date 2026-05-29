@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NexGen Assets - Search Results</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#e8e8e4",
+                        "tertiary": "#000000",
+                        "secondary-fixed-dim": "#bec2ff",
+                        "tertiary-fixed": "#e6e1df",
+                        "surface": "#faf9f5",
+                        "on-tertiary-fixed": "#1d1b1a",
+                        "inverse-surface": "#2f312e",
+                        "secondary-container": "#080cff",
+                        "on-primary-fixed-variant": "#474646",
+                        "on-primary-fixed": "#1c1b1b",
+                        "surface-tint": "#5f5e5e",
+                        "surface-dim": "#dadad6",
+                        "on-background": "#1a1c1a",
+                        "surface-container-low": "#f4f4f0",
+                        "on-secondary-container": "#b6baff",
+                        "inverse-primary": "#c9c6c5",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#e0e0ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eeeeea",
+                        "background": "#faf9f5",
+                        "primary": "#000000",
+                        "surface-bright": "#faf9f5",
+                        "primary-fixed": "#e5e2e1",
+                        "on-surface": "#1a1c1a",
+                        "on-secondary-fixed-variant": "#0000ef",
+                        "secondary": "#0001c0",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#868381",
+                        "on-secondary-fixed": "#00006e",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e2e3df",
+                        "surface-container-highest": "#e2e3df",
+                        "primary-container": "#1c1b1b",
+                        "tertiary-container": "#1d1b1a",
+                        "on-surface-variant": "#444748",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#858383",
+                        "primary-fixed-dim": "#c9c6c5",
+                        "outline-variant": "#c4c7c7",
+                        "inverse-on-surface": "#f1f1ed",
+                        "on-tertiary-fixed-variant": "#484645",
+                        "outline": "#747878",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#cac6c3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "margin-mobile": "16px",
+                        "container-padding": "24px",
+                        "gutter": "1px",
+                        "margin-page": "40px"
+                    },
+                    "fontFamily": {
+                        "headline-xl-mobile": ["Inter"],
+                        "label-mono": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "display-2xl": ["Inter"],
+                        "label-bold": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-xl-mobile": ["32px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-mono": ["12px", {"lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "400"}],
+                        "display-lg": ["72px", {"lineHeight": "72px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                        "headline-xl": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.03em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "display-2xl": ["120px", {"lineHeight": "110px", "letterSpacing": "-0.05em", "fontWeight": "900"}],
+                        "label-bold": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.background'); color: theme('colors.primary'); }
+        .grid-bones { border-right: 1px solid theme('colors.primary'); border-bottom: 1px solid theme('colors.primary'); }
+        .grid-container { border-top: 1px solid theme('colors.primary'); border-left: 1px solid theme('colors.primary'); }
+        /* Mechanical Interaction Styles */
+        .btn-primary:hover { background-color: theme('colors.on-primary-fixed-variant'); color: theme('colors.on-primary'); transition: none; }
+        .btn-ghost:hover { background-color: theme('colors.primary-fixed-dim'); transition: none; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col font-body-md antialiased selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar Shared Component -->
+<header class="bg-background dark:bg-background text-primary dark:text-primary docked full-width top-0 border-b border-primary flat no shadows flex justify-between items-center w-full px-margin-page py-unit h-20 sticky z-50">
+<div class="flex items-center gap-8">
+<a class="text-headline-md font-headline-md font-black tracking-tighter text-primary dark:text-primary" href="#">NEXGEN ASSETS</a>
+<nav class="hidden md:flex gap-6">
+<!-- Highlighted 3D MODELS based on context of catalog search -->
+<a class="text-secondary-fixed-variant border-b-2 border-secondary font-bold hover:bg-secondary hover:text-on-secondary transition-none uppercase" href="#">3D MODELS</a>
+<a class="text-primary font-label-bold uppercase hover:bg-secondary hover:text-on-secondary transition-none uppercase" href="#">UI KITS</a>
+<a class="text-primary font-label-bold uppercase hover:bg-secondary hover:text-on-secondary transition-none uppercase" href="#">DEV ASSETS</a>
+<a class="text-primary font-label-bold uppercase hover:bg-secondary hover:text-on-secondary transition-none uppercase" href="#">AUTHORS</a>
+</nav>
+</div>
+<div class="flex items-center gap-4 flex-1 justify-end">
+<!-- Search Bar Active State -->
+<div class="relative hidden lg:block w-64 mr-4">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary">search</span>
+<input class="w-full bg-surface border-b-2 border-secondary outline-none pl-10 py-2 font-label-mono text-primary focus:ring-0 focus:border-secondary transition-none" placeholder="SEARCH ASSETS..." type="text" value="Brutalist"/>
+</div>
+<a class="text-primary font-label-bold uppercase hover:bg-secondary hover:text-on-secondary transition-none px-4 py-2 border border-primary bg-primary text-on-primary hover:bg-on-primary-fixed-variant" href="#">LOGIN</a>
+</div>
+</header>
+<main class="flex-1 flex flex-col md:flex-row w-full max-w-[1920px] mx-auto grid-container border-b-0">
+<!-- Sidebar Filters (Architectural Grid) -->
+<aside class="w-full md:w-64 lg:w-80 border-r border-primary flex flex-col grid-bones">
+<div class="p-container-padding border-b border-primary">
+<h1 class="font-headline-md text-headline-md font-black tracking-tighter uppercase">CATALOG</h1>
+<div class="mt-2 font-label-mono text-surface-tint uppercase flex items-center gap-2">
+<span>Search:</span>
+<span class="text-primary font-bold">"Brutalist"</span>
+</div>
+</div>
+<!-- Active Filters -->
+<div class="p-container-padding border-b border-primary">
+<h3 class="font-label-bold text-label-bold uppercase mb-4">ACTIVE FILTERS</h3>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1 px-2 py-1 border border-primary bg-secondary text-on-secondary font-label-mono text-label-mono">
+                        Price: $100+
+                        <button class="hover:text-surface-tint transition-none"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1 px-2 py-1 border border-primary bg-secondary text-on-secondary font-label-mono text-label-mono">
+                        Format: .OBJ
+                        <button class="hover:text-surface-tint transition-none"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+</div>
+<button class="mt-4 font-label-mono text-label-mono text-surface-tint hover:text-primary transition-none underline uppercase">Clear All</button>
+</div>
+<!-- Categories -->
+<div class="p-container-padding border-b border-primary">
+<h3 class="font-label-bold text-label-bold uppercase mb-4">CATEGORIES</h3>
+<ul class="space-y-2 font-label-mono text-label-mono uppercase">
+<li><label class="flex items-center gap-2 cursor-pointer hover:bg-surface-variant p-1 transition-none"><input checked="" class="border-primary rounded-none text-primary focus:ring-0" type="checkbox"/> Architecture (12)</label></li>
+<li><label class="flex items-center gap-2 cursor-pointer hover:bg-surface-variant p-1 transition-none"><input class="border-primary rounded-none text-primary focus:ring-0" type="checkbox"/> Furniture (4)</label></li>
+<li><label class="flex items-center gap-2 cursor-pointer hover:bg-surface-variant p-1 transition-none"><input class="border-primary rounded-none text-primary focus:ring-0" type="checkbox"/> Industrial (8)</label></li>
+</ul>
+</div>
+<!-- Sort -->
+<div class="p-container-padding">
+<h3 class="font-label-bold text-label-bold uppercase mb-4">SORT BY</h3>
+<select class="w-full border-b border-primary bg-transparent font-label-mono text-label-mono uppercase outline-none focus:ring-0 focus:border-b-2 py-2 cursor-pointer">
+<option>RELEVANCE</option>
+<option>PRICE: HIGH TO LOW</option>
+<option>PRICE: LOW TO HIGH</option>
+<option>NEWEST</option>
+</select>
+</div>
+</aside>
+<!-- Main Results Grid -->
+<section class="flex-1 flex flex-col">
+<!-- Results Header -->
+<div class="p-container-padding border-b border-primary flex justify-between items-end grid-bones border-r-0">
+<div>
+<h2 class="font-headline-xl text-headline-xl font-bold tracking-tighter uppercase">24 RESULTS</h2>
+</div>
+<div class="hidden md:flex gap-2">
+<button class="p-2 border border-primary bg-primary text-on-primary hover:bg-on-primary-fixed-variant transition-none" title="Grid View">
+<span class="material-symbols-outlined">grid_view</span>
+</button>
+<button class="p-2 border border-primary text-primary hover:bg-surface-variant transition-none" title="List View">
+<span class="material-symbols-outlined">view_list</span>
+</button>
+</div>
+</div>
+<!-- Grid Items -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 w-full">
+<!-- Item 1 -->
+<article class="flex flex-col grid-bones group relative bg-surface hover:bg-surface-container-high transition-none">
+<div class="aspect-square border-b border-primary relative overflow-hidden bg-surface-variant">
+<img alt="Brutalist concrete building" class="w-full h-full object-cover mix-blend-luminosity opacity-90 group-hover:opacity-100 group-hover:mix-blend-normal transition-none" data-alt="A high-contrast architectural render of a brutalist concrete building. The lighting is harsh and directional, creating deep shadows that emphasize the severe, geometric forms of the structure. The color palette is monochromatic, dominated by shades of grey and stark white, fitting the cold, precise utility aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgkv1p6-SIpzG1YfAViQ4t2NK1Kd6h0iLTeI_J_Wx6K-2LhnMTs9MNuQNJR5-FGMVocqCL_37jt05YhJjpvQaSgYRrHHQWBP35zu4d1rScfcjyXYuihp4KXjAZejLNcXY0wT3X7VWBicJQx3OcuKeQaCDixYWT84VB9lcbGu93rfTG4Fc5woE_LGPE8_9DTdZ487v4dZ6dUlSRjuwC2sjXZnUdtlTTGY_WIcKsG7fiMFF1cyO605LazmkDrdzzWfg2TzJeb_-McG1O"/>
+<div class="absolute top-2 right-2 bg-primary text-on-primary font-label-mono text-label-mono px-2 py-1 border border-primary uppercase">.OBJ</div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-body-md text-body-md font-bold uppercase truncate">CONCRETE MONOLITH 01</h3>
+<p class="font-label-mono text-label-mono text-surface-tint uppercase mt-1">Architecture</p>
+</div>
+<div class="mt-4 flex justify-between items-center border-t border-primary pt-2">
+<span class="font-label-mono text-label-mono font-bold">$150.00</span>
+<button class="font-label-mono text-label-mono text-secondary hover:text-primary transition-none uppercase underline">Details</button>
+</div>
+</div>
+</article>
+<!-- Item 2 -->
+<article class="flex flex-col grid-bones group relative bg-surface hover:bg-surface-container-high transition-none">
+<div class="aspect-square border-b border-primary relative overflow-hidden bg-surface-variant">
+<img alt="Minimalist brutalist chair" class="w-full h-full object-cover mix-blend-luminosity opacity-90 group-hover:opacity-100 group-hover:mix-blend-normal transition-none" data-alt="A stark, minimalist render of a brutalist-inspired chair design. The chair features rigid right angles and is constructed from dark, textured steel. It is set against an infinite white void, illuminated by intense, flat lighting. The image conveys architectural integrity and mechanical precision without any soft or organic elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClfKgUn8yyGOP7-lW1nK_f8ybf__FAB0MPXSpIHE9YwYTkTFgbbXKpIa6q0u3tHDvfUoajqfgOjWvxkVQacvGLrdjF9gOh-qHg7vP9jTLM5HLCaha4yQifD7jOCh0CZJUnwx19kAcbxgDOiy2RSXLVW_O3Bjt6YcpHSJFH3MZ168JNCJ1g38K3wSIYbRacsU-uaMptWH4hGCRmg8fl5L4vyaFKiIVQHgI0asn3GeN4zWIqndBwPKuwfjMEHrB-DXVXQ7Me49W5AmlR"/>
+<div class="absolute top-2 right-2 bg-primary text-on-primary font-label-mono text-label-mono px-2 py-1 border border-primary uppercase">.OBJ</div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-body-md text-body-md font-bold uppercase truncate">STEEL CHAIR V2</h3>
+<p class="font-label-mono text-label-mono text-surface-tint uppercase mt-1">Furniture</p>
+</div>
+<div class="mt-4 flex justify-between items-center border-t border-primary pt-2">
+<span class="font-label-mono text-label-mono font-bold">$120.00</span>
+<button class="font-label-mono text-label-mono text-secondary hover:text-primary transition-none uppercase underline">Details</button>
+</div>
+</div>
+</article>
+<!-- Item 3 -->
+<article class="flex flex-col grid-bones group relative bg-surface hover:bg-surface-container-high transition-none">
+<div class="aspect-square border-b border-primary relative overflow-hidden bg-surface-variant">
+<img alt="Industrial concrete pipe structure" class="w-full h-full object-cover mix-blend-luminosity opacity-90 group-hover:opacity-100 group-hover:mix-blend-normal transition-none" data-alt="A detailed 3D render of massive industrial concrete pipes arranged in a strict grid formation. The texture is rough and hyper-realistic, shown under cold, clinical lighting. The composition is highly geometric, emphasizing the structural repetition and flat planes inherent in editorial brutalism style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAfkbSitCP1vkzMH0Ye4iMctQSv5H39pPRi6_xwfetZhr1JABC6qF0U_prc30Z9jnz1k9xu7vqfxKGI7sFscwngPC2rnmNDCgvHJkm2ZgZ1h8cgG0vpkFpck__TF48NhM5dJwvcRRVavA_itrWPovAWr_ekMmAjQzONCUPmkvKjw-azfGweGLFx2lsf5Tp_NHhVKWBaeMtC-BEHWHSGuqoUuQCRMUEb6r-GqblGev9Ns7ztCgu6QXioxO5qkm6ByBt6rwJr_clvqe5"/>
+<div class="absolute top-2 right-2 bg-primary text-on-primary font-label-mono text-label-mono px-2 py-1 border border-primary uppercase">.OBJ</div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-body-md text-body-md font-bold uppercase truncate">INDUSTRIAL PIPING SET</h3>
+<p class="font-label-mono text-label-mono text-surface-tint uppercase mt-1">Industrial</p>
+</div>
+<div class="mt-4 flex justify-between items-center border-t border-primary pt-2">
+<span class="font-label-mono text-label-mono font-bold">$200.00</span>
+<button class="font-label-mono text-label-mono text-secondary hover:text-primary transition-none uppercase underline">Details</button>
+</div>
+</div>
+</article>
+<!-- Item 4 -->
+<article class="flex flex-col grid-bones group relative bg-surface hover:bg-surface-container-high transition-none">
+<div class="aspect-square border-b border-primary relative overflow-hidden bg-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[64px] text-surface-tint opacity-50">deployed_code</span>
+<div class="absolute top-2 right-2 bg-primary text-on-primary font-label-mono text-label-mono px-2 py-1 border border-primary uppercase">.OBJ</div>
+</div>
+<div class="p-4 flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-body-md text-body-md font-bold uppercase truncate">MODULAR FACADE 04</h3>
+<p class="font-label-mono text-label-mono text-surface-tint uppercase mt-1">Architecture</p>
+</div>
+<div class="mt-4 flex justify-between items-center border-t border-primary pt-2">
+<span class="font-label-mono text-label-mono font-bold">$180.00</span>
+<button class="font-label-mono text-label-mono text-secondary hover:text-primary transition-none uppercase underline">Details</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<div class="p-container-padding flex justify-between items-center border-t border-primary grid-bones border-r-0 border-b-0 mt-auto">
+<button class="px-4 py-2 border border-primary bg-surface font-label-mono text-label-mono hover:bg-surface-variant transition-none uppercase flex items-center gap-2" disabled="">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span> PREV
+                </button>
+<div class="font-label-mono text-label-mono flex gap-2">
+<span class="w-8 h-8 flex items-center justify-center border border-primary bg-primary text-on-primary">1</span>
+<a class="w-8 h-8 flex items-center justify-center border border-primary bg-surface hover:bg-secondary hover:text-on-secondary transition-none" href="#">2</a>
+<span class="w-8 h-8 flex items-center justify-center">...</span>
+<a class="w-8 h-8 flex items-center justify-center border border-primary bg-surface hover:bg-secondary hover:text-on-secondary transition-none" href="#">6</a>
+</div>
+<button class="px-4 py-2 border border-primary bg-surface font-label-mono text-label-mono hover:bg-surface-variant transition-none uppercase flex items-center gap-2">
+                    NEXT <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="bg-background dark:bg-background text-primary dark:text-primary full-width bottom-0 border-t border-primary flat no shadows flex flex-col md:flex-row justify-between items-center w-full px-margin-page py-10 gap-4 static technical layout">
+<div class="font-headline-md text-headline-md font-black">NEXGEN ASSETS</div>
+<nav class="flex gap-6 font-label-mono text-label-mono uppercase tracking-widest">
+<a class="text-on-surface-variant hover:text-secondary-fixed-variant transition-none" href="#">TERMS</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed-variant transition-none" href="#">PRIVACY</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed-variant transition-none" href="#">LICENSE</a>
+<a class="text-on-surface-variant hover:text-secondary-fixed-variant transition-none" href="#">SUPPORT</a>
+</nav>
+<div class="font-label-mono text-label-mono uppercase tracking-widest text-on-surface-variant">©2024 NEXGEN ASSETS. ALL RIGHTS RESERVED.</div>
+</footer>
+</body></html>

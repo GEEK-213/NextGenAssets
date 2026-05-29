@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashboard - NEXGEN ASSETS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#e8e8e4",
+                      "tertiary": "#000000",
+                      "secondary-fixed-dim": "#bec2ff",
+                      "tertiary-fixed": "#e6e1df",
+                      "surface": "#faf9f5",
+                      "on-tertiary-fixed": "#1d1b1a",
+                      "inverse-surface": "#2f312e",
+                      "secondary-container": "#080cff",
+                      "on-primary-fixed-variant": "#474646",
+                      "on-primary-fixed": "#1c1b1b",
+                      "surface-tint": "#5f5e5e",
+                      "surface-dim": "#dadad6",
+                      "on-background": "#1a1c1a",
+                      "surface-container-low": "#f4f4f0",
+                      "on-secondary-container": "#b6baff",
+                      "inverse-primary": "#c9c6c5",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed": "#e0e0ff",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container": "#eeeeea",
+                      "background": "#faf9f5",
+                      "primary": "#000000",
+                      "surface-bright": "#faf9f5",
+                      "primary-fixed": "#e5e2e1",
+                      "on-surface": "#1a1c1a",
+                      "on-secondary-fixed-variant": "#0000ef",
+                      "secondary": "#0001c0",
+                      "error": "#ba1a1a",
+                      "on-tertiary-container": "#868381",
+                      "on-secondary-fixed": "#00006e",
+                      "on-primary": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "surface-variant": "#e2e3df",
+                      "surface-container-highest": "#e2e3df",
+                      "primary-container": "#1c1b1b",
+                      "tertiary-container": "#1d1b1a",
+                      "on-surface-variant": "#444748",
+                      "on-secondary": "#ffffff",
+                      "on-primary-container": "#858383",
+                      "primary-fixed-dim": "#c9c6c5",
+                      "outline-variant": "#c4c7c7",
+                      "inverse-on-surface": "#f1f1ed",
+                      "on-tertiary-fixed-variant": "#484645",
+                      "outline": "#747878",
+                      "on-error-container": "#93000a",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed-dim": "#cac6c3"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "4px",
+                      "margin-mobile": "16px",
+                      "container-padding": "24px",
+                      "gutter": "1px",
+                      "margin-page": "40px"
+              },
+              "fontFamily": {
+                      "headline-xl-mobile": [
+                              "Inter"
+                      ],
+                      "label-mono": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-xl": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "display-2xl": [
+                              "Inter"
+                      ],
+                      "label-bold": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-xl-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "36px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-mono": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "72px",
+                                      "letterSpacing": "-0.04em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-xl": [
+                              "48px",
+                              {
+                                      "lineHeight": "52px",
+                                      "letterSpacing": "-0.03em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-2xl": [
+                              "120px",
+                              {
+                                      "lineHeight": "110px",
+                                      "letterSpacing": "-0.05em",
+                                      "fontWeight": "900"
+                              }
+                      ],
+                      "label-bold": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "letterSpacing": "0em",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.surface'); color: theme('colors.primary'); }
+        .border-grid { border: 1px solid theme('colors.primary'); }
+        .border-grid-b { border-bottom: 1px solid theme('colors.primary'); }
+        .border-grid-t { border-top: 1px solid theme('colors.primary'); }
+        .border-grid-l { border-left: 1px solid theme('colors.primary'); }
+        .border-grid-r { border-right: 1px solid theme('colors.primary'); }
+    </style>
+</head>
+<body class="flex flex-col md:flex-row min-h-screen bg-surface">
+<!-- Mobile Top Navigation (Visible only on mobile) -->
+<header class="md:hidden flex justify-between items-center w-full px-margin-mobile py-4 border-b border-primary bg-surface z-50 sticky top-0">
+<div class="font-headline-md text-headline-md font-black tracking-tighter text-primary">NEXGEN ASSETS</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary">search</span>
+<span class="material-symbols-outlined text-primary">menu</span>
+</div>
+</header>
+<!-- SideNavBar (Visible on Desktop) -->
+<aside class="hidden md:flex flex-col h-screen w-64 border-r border-primary bg-surface sticky top-0 shrink-0 z-40">
+<!-- Header -->
+<div class="p-container-padding border-b border-primary">
+<div class="font-headline-md text-headline-md font-black text-primary mb-4">NEXGEN ASSETS</div>
+<div class="flex items-center gap-4">
+<img alt="ARCHITECT Avatar" class="w-12 h-12 rounded-none border border-primary object-cover" data-alt="A stark, high-contrast black and white portrait of a confident male creative professional with short hair, staring intensely into the camera. The background is pure white. The lighting is harsh and dramatic, emphasizing angular facial features. Editorial brutalism style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF8reDS2C-IXq8EFZ12NQ6B4ZU9kvbiojwv9uNBsR5dm2VanaO5_TpW6HWh5LhYT4QvohL8h3thcQiJWF9e5nReLJYYio9bRa2ApnAEU9CZZTyOJSNGw54ta_BB6bnsmpjzslslauMVq0CR0OaddI-6z7SjigY3yTMp8M7D9DllMukqR6QJvNzXA9CHmVsJ_wSqbEpwG5HoDxLxYPgp4QZDqVPgvtEsMyF7lB0JQJ2cGPV98XVqYzlM19jZEOuCbjsh_vRxKU00cHe"/>
+<div>
+<div class="font-label-bold text-label-bold text-primary uppercase">ARCHITECT</div>
+<div class="font-label-mono text-label-mono text-outline">Verified Creator</div>
+</div>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav class="flex-1 flex flex-col pt-4">
+<!-- Active Tab: Dashboard -->
+<a class="bg-secondary text-on-secondary p-4 flex items-center gap-4 border-y border-primary mt-[-1px]" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-label-bold text-label-bold uppercase">Dashboard</span>
+</a>
+<a class="text-primary p-4 flex items-center gap-4 hover:bg-surface-container border-b border-primary transition-none" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-label-bold text-label-bold uppercase">Assets</span>
+</a>
+<a class="text-primary p-4 flex items-center gap-4 hover:bg-surface-container border-b border-primary transition-none" href="#">
+<span class="material-symbols-outlined">monitoring</span>
+<span class="font-label-bold text-label-bold uppercase">Analytics</span>
+</a>
+<a class="text-primary p-4 flex items-center gap-4 hover:bg-surface-container border-b border-primary transition-none" href="#">
+<span class="material-symbols-outlined">collections_bookmark</span>
+<span class="font-label-bold text-label-bold uppercase">Library</span>
+</a>
+<a class="text-primary p-4 flex items-center gap-4 hover:bg-surface-container border-b border-primary transition-none" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-bold text-label-bold uppercase">Settings</span>
+</a>
+</nav>
+<!-- CTA & Footer -->
+<div class="p-4 border-t border-primary">
+<button class="w-full bg-primary text-on-primary font-label-bold text-label-bold uppercase py-3 border border-primary hover:bg-secondary hover:text-on-secondary transition-none mb-4">
+                New Release
+            </button>
+<div class="flex flex-col gap-2">
+<a class="text-outline hover:text-primary font-label-mono text-label-mono flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[16px]">help</span> Help
+                </a>
+<a class="text-outline hover:text-primary font-label-mono text-label-mono flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[16px]">logout</span> Logout
+                </a>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col min-w-0 bg-surface">
+<!-- Top App Bar (Desktop Contextual Header) -->
+<div class="hidden md:flex justify-between items-center w-full px-margin-page py-6 border-b border-primary bg-surface z-30 sticky top-0">
+<h1 class="font-headline-xl text-headline-xl text-primary font-bold uppercase tracking-tight">System Dashboard</h1>
+<div class="flex items-center gap-6">
+<div class="relative">
+<input class="bg-transparent border-0 border-b border-primary rounded-none px-0 py-2 font-label-mono text-label-mono text-primary placeholder:text-outline focus:ring-0 focus:border-b-2 focus:border-secondary w-64 transition-none" placeholder="SEARCH ASSETS..." type="text"/>
+<span class="material-symbols-outlined absolute right-0 top-2 text-primary pointer-events-none">search</span>
+</div>
+<button class="bg-surface text-primary border border-primary font-label-bold text-label-bold uppercase px-6 py-2 hover:bg-secondary hover:text-on-secondary hover:border-secondary transition-none flex items-center gap-2">
+<span class="material-symbols-outlined">upload</span> Upload
+                </button>
+</div>
+</div>
+<!-- Dashboard Content Grid -->
+<div class="flex-1 p-margin-mobile md:p-margin-page grid grid-cols-1 lg:grid-cols-12 gap-0 border-grid bg-surface">
+<!-- Left Column: My Assets Grid (Spans 8 cols) -->
+<div class="lg:col-span-8 flex flex-col border-grid-b lg:border-grid-b-0 lg:border-grid-r border-primary">
+<!-- Section Header -->
+<div class="p-4 border-grid-b border-primary bg-surface flex justify-between items-center">
+<h2 class="font-headline-md text-headline-md font-bold text-primary uppercase">My Assets</h2>
+<div class="flex gap-2">
+<button class="font-label-mono text-label-mono border border-primary px-3 py-1 hover:bg-primary hover:text-on-primary transition-none">FILTER</button>
+<button class="font-label-mono text-label-mono border border-primary px-3 py-1 hover:bg-primary hover:text-on-primary transition-none">SORT</button>
+</div>
+</div>
+<!-- Asset Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 gap-0">
+<!-- Asset Card 1 -->
+<div class="border-grid-b sm:border-grid-r border-primary p-4 flex flex-col group relative">
+<div class="aspect-square bg-surface-container border border-primary mb-4 relative overflow-hidden">
+<img alt="Abstract 3D Shape" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-none" data-alt="A pristine, minimalist 3D rendering of complex geometric shapes floating in a stark white space. The lighting is even and flat, emphasizing the sharp edges and smooth surfaces of the objects. The scene uses a strict monochromatic palette of blacks, whites, and greys. Editorial brutalism style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCC63_zpc1qmLfXww1YyTZ0Qer5ShhriQbq-T3MCT4ExL54A5LS5Qr3NnG61px65-y6d2_NRD3P_XJEo_yNoL8DpUSj7Rja-SVix5roajUUL1NDp65iQJAPjpeEhzE5NISglp_fJRRSMSSkIqwG1deNV39NyRM7yvpLkVYSZS-HApjQWUq528o7N05zIkAQdozfAyVCoQKi1qDjcTzYfZjMMfwLObxm51Cp9aP2qPVKaIEMTIwqUgJcapIA3fNIyiI1BtRsF0WiDIFD"/>
+<div class="absolute top-2 left-2 bg-primary text-on-primary font-label-mono text-label-mono px-2 py-0.5 uppercase border border-primary">V 2.1</div>
+</div>
+<div class="flex-1">
+<h3 class="font-body-lg text-body-lg font-bold text-primary truncate">Obsidian Shards Pack</h3>
+<p class="font-label-mono text-label-mono text-outline mt-1">3D MODELS • 24 ITEMS</p>
+</div>
+<div class="mt-4 pt-4 border-t border-primary flex justify-between items-center">
+<span class="font-label-mono text-label-mono text-secondary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">check_circle</span> LATEST</span>
+<button class="material-symbols-outlined text-primary hover:text-secondary transition-none">download</button>
+</div>
+</div>
+<!-- Asset Card 2 -->
+<div class="border-grid-b sm:border-grid-r border-primary p-4 flex flex-col group relative bg-surface-container-low">
+<div class="aspect-square bg-surface-container border border-primary mb-4 relative overflow-hidden">
+<img alt="Brutalist UI Kit" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-none" data-alt="A stark, high-contrast screenshot of a minimalist user interface design featuring sharp lines, heavy typography, and a strict grid layout. The colors are limited to pure white backgrounds, black text and borders, with single instances of electric blue for accents. Editorial brutalism aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsyWEdeNcvQ6PinSrVqYDc3LWNj8VAXp1xfyOA1h2v9cxQpjRd8cIl2_HPwFVKK7ErxXWXL3uTZNWlREYoBuiYeh9ht6dQVPm9YlsIIds_byxK-Zwy77JjZewxkb1PsilWp8C9Y5pe1ZZddQ-6En_10TFSvj65VQGxZDTIHQVvHnT9EL1gNWDAbogeplFgJjTN2cqguuiiricgot6k9Mpcmy3fxatD68thDlLcjVo_yokUXkn0Z-udESPcjdsSUKtDe_JH8en5e323"/>
+<div class="absolute top-2 left-2 bg-secondary text-on-secondary font-label-mono text-label-mono px-2 py-0.5 uppercase border border-primary">V 1.0</div>
+</div>
+<div class="flex-1">
+<h3 class="font-body-lg text-body-lg font-bold text-primary truncate">Brutalist UI Core</h3>
+<p class="font-label-mono text-label-mono text-outline mt-1">FIGMA UI KIT • 120 COMPONENTS</p>
+</div>
+<div class="mt-4 pt-4 border-t border-primary flex justify-between items-center">
+<span class="font-label-mono text-label-mono text-primary flex items-center gap-1 bg-primary text-on-primary px-2"><span class="material-symbols-outlined text-[14px]">update</span> UPDATE AVAIL</span>
+<button class="material-symbols-outlined text-primary hover:text-secondary transition-none">download</button>
+</div>
+</div>
+<!-- Asset Card 3 -->
+<div class="border-grid-b xl:border-grid-r sm:border-grid-r-0 border-primary p-4 flex flex-col group relative">
+<div class="aspect-square bg-surface-container border border-primary mb-4 relative overflow-hidden">
+<img alt="Wireframe Textures" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-none" data-alt="A highly detailed close-up of a complex architectural wireframe grid. The lines are incredibly thin and precise, black on a stark white background. The pattern is dense and mathematical, creating a sense of cold structural logic. Minimalist, brutalist graphic design style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTb0e-OMHcCXXkK9Rl0K49gFQetkPuahuSGGLpVu1hK_8DUMhUH41X8IwDpnlZGB3S0GOeb_Z_xZ9d-yCJrtdQ2Nlbqm_8_jyh7b_fAqjEp5O-Zj1cXylEQVN2QbVtkSfG4nRFbPd-LdYgp61QSEaWKlfyXQdP9Jn45z1D3aD9zNlfmFzAi8mmjy0iNm4ytI5zTevPUJQpHxFnhwJ6ZQ96FMNZ648yUPak-ob11ZjxA69U6QwULyXLF2aUq6qGTZHnytPoqevEJgJK"/>
+<div class="absolute top-2 left-2 bg-primary text-on-primary font-label-mono text-label-mono px-2 py-0.5 uppercase border border-primary">V 4.5</div>
+</div>
+<div class="flex-1">
+<h3 class="font-body-lg text-body-lg font-bold text-primary truncate">Grid Topology Textures</h3>
+<p class="font-label-mono text-label-mono text-outline mt-1">TEXTURES • 4K RES</p>
+</div>
+<div class="mt-4 pt-4 border-t border-primary flex justify-between items-center">
+<span class="font-label-mono text-label-mono text-secondary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">check_circle</span> LATEST</span>
+<button class="material-symbols-outlined text-primary hover:text-secondary transition-none">download</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Activity Log & Quick Stats (Spans 4 cols) -->
+<div class="lg:col-span-4 flex flex-col bg-surface">
+<!-- Quick Stats Mini-Bento -->
+<div class="grid grid-cols-2 border-grid-b border-primary">
+<div class="p-6 border-r border-primary">
+<div class="font-label-mono text-label-mono text-outline uppercase mb-2">Total Assets</div>
+<div class="font-headline-xl text-headline-xl font-black text-primary">14</div>
+</div>
+<div class="p-6">
+<div class="font-label-mono text-label-mono text-outline uppercase mb-2">Active Licenses</div>
+<div class="font-headline-xl text-headline-xl font-black text-primary">12</div>
+</div>
+</div>
+<!-- Recent Activity Section -->
+<div class="flex-1 flex flex-col">
+<div class="p-4 border-grid-b border-primary bg-surface flex justify-between items-center">
+<h2 class="font-headline-md text-headline-md font-bold text-primary uppercase">Activity Log</h2>
+</div>
+<div class="flex-1 overflow-y-auto">
+<!-- Log Item 1 -->
+<div class="p-4 border-grid-b border-primary hover:bg-surface-container-high transition-none flex gap-4 items-start">
+<div class="w-8 h-8 border border-primary flex items-center justify-center bg-surface shrink-0">
+<span class="material-symbols-outlined text-[16px] text-primary">download</span>
+</div>
+<div class="flex-1">
+<div class="font-body-md text-body-md font-bold text-primary">Brutalist UI Core downloaded</div>
+<div class="font-label-mono text-label-mono text-outline mt-1">LICENSE: STANDARD • WORKSTATION 1</div>
+<div class="font-label-mono text-label-mono text-primary mt-2">TODAY, 14:32</div>
+</div>
+</div>
+<!-- Log Item 2 -->
+<div class="p-4 border-grid-b border-primary hover:bg-surface-container-high transition-none flex gap-4 items-start">
+<div class="w-8 h-8 border border-primary flex items-center justify-center bg-surface shrink-0">
+<span class="material-symbols-outlined text-[16px] text-primary">shopping_cart</span>
+</div>
+<div class="flex-1">
+<div class="font-body-md text-body-md font-bold text-primary">Obsidian Shards Pack purchased</div>
+<div class="font-label-mono text-label-mono text-outline mt-1">ORDER #NX-8821 • $45.00</div>
+<div class="font-label-mono text-label-mono text-primary mt-2">YESTERDAY, 09:15</div>
+</div>
+</div>
+<!-- Log Item 3 -->
+<div class="p-4 border-grid-b border-primary hover:bg-surface-container-high transition-none flex gap-4 items-start">
+<div class="w-8 h-8 border border-primary flex items-center justify-center bg-surface shrink-0">
+<span class="material-symbols-outlined text-[16px] text-primary">autorenew</span>
+</div>
+<div class="flex-1">
+<div class="font-body-md text-body-md font-bold text-primary">Grid Topology Textures updated</div>
+<div class="font-label-mono text-label-mono text-outline mt-1">VERSION 4.5 APPLIED AUTOMATICALLY</div>
+<div class="font-label-mono text-label-mono text-primary mt-2">OCT 24, 11:00</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="flex flex-col md:flex-row justify-between items-center px-margin-page py-6 w-full border-t border-primary bg-surface mt-auto">
+<div class="font-label-bold text-label-bold uppercase tracking-widest text-primary mb-4 md:mb-0">
+                © 2024 NEXGEN ASSETS. ALL SYSTEMS OPERATIONAL.
+            </div>
+<div class="flex gap-6 font-label-mono text-label-mono">
+<a class="text-primary hover:text-secondary opacity-70 hover:opacity-100 transition-none uppercase" href="#">Documentation</a>
+<a class="text-primary hover:text-secondary opacity-70 hover:opacity-100 transition-none uppercase" href="#">API</a>
+<a class="text-primary hover:text-secondary opacity-70 hover:opacity-100 transition-none uppercase" href="#">Terms</a>
+<a class="text-primary hover:text-secondary opacity-70 hover:opacity-100 transition-none uppercase" href="#">Privacy</a>
+</div>
+</footer>
+</main>
+<!-- Mobile Bottom Navigation (Visible only on mobile) -->
+<nav class="md:hidden fixed bottom-0 w-full bg-surface border-t border-primary flex justify-around py-3 z-50">
+<a class="flex flex-col items-center gap-1 text-secondary" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-label-bold text-label-bold uppercase text-[10px]">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary opacity-70" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-label-bold text-label-bold uppercase text-[10px]">Assets</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary opacity-70" href="#">
+<span class="material-symbols-outlined">monitoring</span>
+<span class="font-label-bold text-label-bold uppercase text-[10px]">Analytics</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary opacity-70" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-bold text-label-bold uppercase text-[10px]">Settings</span>
+</a>
+</nav>
+</body></html>

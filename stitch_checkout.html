@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NexGen Assets - Checkout</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#5f5e5e",
+                      "secondary-container": "#080cff",
+                      "primary": "#000000",
+                      "on-secondary": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "surface-variant": "#e2e3df",
+                      "outline-variant": "#c4c7c7",
+                      "on-surface": "#1a1c1a",
+                      "surface-bright": "#faf9f5",
+                      "primary-fixed-dim": "#c9c6c5",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#e8e8e4",
+                      "on-primary-fixed-variant": "#474646",
+                      "surface-container-low": "#f4f4f0",
+                      "surface-container-highest": "#e2e3df",
+                      "tertiary-fixed-dim": "#cac6c3",
+                      "tertiary-container": "#1d1b1a",
+                      "surface": "#faf9f5",
+                      "on-tertiary-fixed-variant": "#484645",
+                      "on-tertiary-container": "#868381",
+                      "primary-fixed": "#e5e2e1",
+                      "on-primary-fixed": "#1c1b1b",
+                      "background": "#faf9f5",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed-variant": "#0000ef",
+                      "surface-container": "#eeeeea",
+                      "on-secondary-fixed": "#00006e",
+                      "primary-container": "#1c1b1b",
+                      "on-tertiary-fixed": "#1d1b1a",
+                      "inverse-surface": "#2f312e",
+                      "error-container": "#ffdad6",
+                      "inverse-on-surface": "#f1f1ed",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#0001c0",
+                      "tertiary": "#000000",
+                      "surface-dim": "#dadad6",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed": "#e6e1df",
+                      "secondary-fixed": "#e0e0ff",
+                      "outline": "#747878",
+                      "on-surface-variant": "#444748",
+                      "inverse-primary": "#c9c6c5",
+                      "secondary-fixed-dim": "#bec2ff",
+                      "on-primary-container": "#858383",
+                      "on-error": "#ffffff",
+                      "on-background": "#1a1c1a",
+                      "on-secondary-container": "#b6baff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0rem",
+                      "lg": "0rem",
+                      "xl": "0rem",
+                      "full": "0rem"
+              },
+              "spacing": {
+                      "unit": "4px",
+                      "margin-page": "40px",
+                      "margin-mobile": "16px",
+                      "gutter": "1px",
+                      "container-padding": "24px"
+              },
+              "fontFamily": {
+                      "label-mono": ["Inter"],
+                      "body-md": ["Inter"],
+                      "headline-xl-mobile": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "label-bold": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "display-2xl": ["Inter"],
+                      "headline-xl": ["Inter"]
+              },
+              "fontSize": {
+                      "label-mono": ["12px", {"lineHeight": "16px", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "headline-xl-mobile": ["32px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "label-bold": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "display-lg": ["72px", {"lineHeight": "72px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                      "display-2xl": ["120px", {"lineHeight": "110px", "letterSpacing": "-0.05em", "fontWeight": "900"}],
+                      "headline-xl": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.03em", "fontWeight": "700"}]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        /* Force no rounding globally per Brutalism spec if Tailwind fails */
+        * { border-radius: 0 !important; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0; }
+      </style>
+</head>
+<body class="bg-surface text-primary min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<nav class="bg-surface dark:bg-surface text-primary dark:text-on-surface docked full-width top-0 border-b border-primary dark:border-outline flat no shadows flex justify-between items-center w-full px-margin-page py-4">
+<div class="font-headline-md text-headline-md font-black tracking-tighter text-primary dark:text-on-surface uppercase">
+            NEXGEN ASSETS
+        </div>
+<div class="hidden md:flex gap-8 border-l border-primary pl-8">
+<a class="text-primary dark:text-on-surface hover:text-secondary hover:bg-surface-container-high transition-none px-4 py-2 font-label-bold text-label-bold uppercase" href="#">Explore</a>
+<a class="text-primary dark:text-on-surface hover:text-secondary hover:bg-surface-container-high transition-none px-4 py-2 font-label-bold text-label-bold uppercase" href="#">Creators</a>
+<a class="text-primary dark:text-on-surface hover:text-secondary hover:bg-surface-container-high transition-none px-4 py-2 font-label-bold text-label-bold uppercase" href="#">Market</a>
+</div>
+<div class="flex items-center gap-6 border-l border-primary pl-8">
+<button class="font-label-bold text-label-bold uppercase text-primary hover:text-secondary">Upload</button>
+<button class="text-primary hover:text-secondary">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<div class="w-8 h-8 border border-primary bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-sm" data-icon="person">person</span>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full">
+<!-- Header -->
+<div class="border-b border-primary px-margin-page py-12">
+<h1 class="font-display-2xl text-display-2xl uppercase text-primary">CHECKOUT</h1>
+</div>
+<!-- 2 Column Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 w-full">
+<!-- LEFT COLUMN: ORDER REVIEW & LICENSE -->
+<div class="md:col-span-8 border-r border-primary">
+<!-- Section: Order Review -->
+<div class="p-container-padding border-b border-primary">
+<h2 class="font-headline-xl text-headline-xl mb-8 uppercase">ORDER REVIEW</h2>
+<div class="border border-primary flex flex-col md:flex-row">
+<div class="w-full md:w-1/3 border-b md:border-b-0 md:border-r border-primary p-4 bg-surface-container-low">
+<img alt="Asset Thumbnail" class="w-full h-auto aspect-video object-cover grayscale border border-primary mix-blend-multiply" src="https://lh3.googleusercontent.com/aida/ADBb0uh4e4WfC-x_4xCUctCk1t0zwA5Twi2Isw1POO-QOms3bU8HkG73j1pOnuAG-b7VoRDtWVsm01Ovf5iGfzxbQyUvpnqqD8JBRvNXkuh_gnQsXGMRJ3lohlYaa2nlWvOI-jWJx_YbmKmY2yT109A0gixatZhxFThrCESEEqi2y_JCT1rLubEkx6-rSAPYhfDhe7ZqWIK-2v-Yk-Bc6tNQZ5fGrpMi4rcQeU3cuBr29NuaCHnMpEXPXEMqTvoM"/>
+</div>
+<div class="w-full md:w-2/3 p-6 flex flex-col justify-between">
+<div>
+<div class="font-label-mono text-label-mono mb-2 text-outline">ASSET ID: NX-992A-V1</div>
+<h3 class="font-headline-md text-headline-md mb-1 uppercase">VOID_CORE_V1.OBJ</h3>
+<p class="font-body-md text-body-md mb-4">High-fidelity geometric primitive. Optimized for UE5 and brutalist architectural renders.</p>
+</div>
+<div class="flex justify-between items-end">
+<div class="font-label-bold text-label-bold bg-surface-container-high px-3 py-1 border border-primary inline-block">3D MODEL / .OBJ / .FBX</div>
+<div class="font-headline-md text-headline-md">$240.00</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: License Agreement -->
+<div class="p-container-padding">
+<h2 class="font-headline-md text-headline-md mb-6 uppercase border-b border-primary pb-4">LICENSE AGREEMENT</h2>
+<div class="bg-surface-bright border border-primary p-6">
+<div class="grid grid-cols-2 border-b border-primary pb-4 mb-4">
+<div class="font-label-mono text-label-mono text-outline uppercase">License Type</div>
+<div class="font-label-bold text-label-bold text-right uppercase">Commercial / Unlimited</div>
+</div>
+<div class="grid grid-cols-1 gap-0 border border-primary">
+<!-- Row 1 -->
+<div class="grid grid-cols-1 md:grid-cols-3 border-b border-primary last:border-b-0">
+<div class="p-4 border-b md:border-b-0 md:border-r border-primary bg-surface-container-low font-label-mono text-label-mono">01. PERMITTED USE</div>
+<div class="p-4 md:col-span-2 font-body-md text-body-md">Unlimited rendering in commercial projects, architectural visualizations, and baked interactive media.</div>
+</div>
+<!-- Row 2 -->
+<div class="grid grid-cols-1 md:grid-cols-3 border-b border-primary last:border-b-0">
+<div class="p-4 border-b md:border-b-0 md:border-r border-primary bg-surface-container-low font-label-mono text-label-mono">02. REDISTRIBUTION</div>
+<div class="p-4 md:col-span-2 font-body-md text-body-md text-error">STRICTLY PROHIBITED. Source files (.obj, .fbx) may not be repackaged, resold, or shared publicly.</div>
+</div>
+<!-- Row 3 -->
+<div class="grid grid-cols-1 md:grid-cols-3 border-b border-primary last:border-b-0">
+<div class="p-4 border-b md:border-b-0 md:border-r border-primary bg-surface-container-low font-label-mono text-label-mono">03. MODIFICATION</div>
+<div class="p-4 md:col-span-2 font-body-md text-body-md">Permitted. Derivative works must still adhere to distribution restrictions outlined in Section 02.</div>
+</div>
+</div>
+<div class="mt-6 flex items-start gap-4">
+<input class="mt-1 w-5 h-5 border-primary bg-surface text-secondary focus:ring-secondary focus:ring-offset-0 rounded-none cursor-pointer" id="accept_terms" type="checkbox"/>
+<label class="font-body-md text-body-md cursor-pointer" for="accept_terms">
+                                I confirm that I have read and agree to the precise, unyielding terms of the NexGen Assets Commercial License. I understand violations will result in immediate asset revocation.
+                            </label>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: PAYMENT & TOTAL -->
+<div class="md:col-span-4 bg-surface-container-low flex flex-col h-full">
+<div class="p-container-padding flex-grow">
+<h2 class="font-headline-md text-headline-md mb-8 uppercase border-b border-primary pb-4">PAYMENT DETAILS</h2>
+<form class="space-y-6">
+<div>
+<label class="block font-label-bold text-label-bold mb-2 uppercase">Cardholder Name</label>
+<input class="w-full border-t-0 border-l-0 border-r-0 border-b border-primary bg-transparent font-body-md text-body-md focus:border-b-2 focus:border-secondary focus:ring-0 p-0 pb-2" type="text" value="ARCHITECT USER"/>
+</div>
+<div>
+<label class="block font-label-bold text-label-bold mb-2 uppercase">Card Number</label>
+<div class="relative">
+<input class="w-full border-t-0 border-l-0 border-r-0 border-b border-primary bg-transparent font-body-md text-body-md focus:border-b-2 focus:border-secondary focus:ring-0 p-0 pb-2 pl-8 font-mono" placeholder="XXXX XXXX XXXX XXXX" type="text"/>
+<span class="material-symbols-outlined absolute left-0 top-0 text-outline" data-icon="credit_card">credit_card</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div>
+<label class="block font-label-bold text-label-bold mb-2 uppercase">Expiry</label>
+<input class="w-full border-t-0 border-l-0 border-r-0 border-b border-primary bg-transparent font-body-md text-body-md focus:border-b-2 focus:border-secondary focus:ring-0 p-0 pb-2 font-mono" placeholder="MM/YY" type="text"/>
+</div>
+<div>
+<label class="block font-label-bold text-label-bold mb-2 uppercase">CVC</label>
+<input class="w-full border-t-0 border-l-0 border-r-0 border-b border-primary bg-transparent font-body-md text-body-md focus:border-b-2 focus:border-secondary focus:ring-0 p-0 pb-2 font-mono" placeholder="XXX" type="text"/>
+</div>
+</div>
+</form>
+</div>
+<!-- Order Total Fixed Bottom -->
+<div class="bg-surface border-t border-primary p-container-padding">
+<h2 class="font-headline-md text-headline-md mb-6 uppercase">ORDER TOTAL</h2>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between items-center font-body-md text-body-md">
+<span class="text-outline">Subtotal</span>
+<span>$240.00</span>
+</div>
+<div class="flex justify-between items-center font-body-md text-body-md">
+<span class="text-outline">Tax (Est)</span>
+<span>$0.00</span>
+</div>
+<div class="border-t border-primary pt-4 flex justify-between items-center">
+<span class="font-headline-md text-headline-md uppercase">Total</span>
+<span class="font-headline-xl text-headline-xl">$240.00</span>
+</div>
+</div>
+<button class="w-full bg-secondary text-on-secondary border border-primary py-4 font-headline-md text-headline-md uppercase hover:bg-secondary-fixed-dim hover:text-primary transition-none flex justify-center items-center gap-2 group">
+                        COMPLETE PURCHASE
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<p class="font-label-mono text-label-mono text-center mt-4 text-outline uppercase">Encrypted &amp; Secured Transfer</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-surface text-primary dark:text-on-surface full-width border-t border-primary dark:border-outline flat no shadows flex justify-between items-center px-margin-page py-6 w-full mt-auto">
+<div class="font-label-bold text-label-bold uppercase tracking-widest">
+            © 2024 NEXGEN ASSETS. ALL SYSTEMS OPERATIONAL.
+        </div>
+<div class="flex gap-6 font-label-mono text-label-mono">
+<a class="text-primary dark:text-on-surface opacity-70 hover:opacity-100 hover:text-secondary" href="#">Documentation</a>
+<a class="text-primary dark:text-on-surface opacity-70 hover:opacity-100 hover:text-secondary" href="#">API</a>
+<a class="text-primary dark:text-on-surface opacity-70 hover:opacity-100 hover:text-secondary" href="#">Terms</a>
+<a class="text-primary dark:text-on-surface opacity-70 hover:opacity-100 hover:text-secondary" href="#">Privacy</a>
+</div>
+</footer>
+</body></html>
